@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-20T14:27:25+00:00",
+ "generado": "2026-11-30T20:34:46+00:00",
  "resumen": {
   "pruebas": 19,
   "correctas": 19,
@@ -110,7 +110,7 @@
    "fuente": "cofog",
    "prueba": "Las diez divisiones suman el total de cada administración y comunidad",
    "ok": true,
-   "casos": 231,
+   "casos": 252,
    "fallos": [],
    "n_fallos": 0
   },
