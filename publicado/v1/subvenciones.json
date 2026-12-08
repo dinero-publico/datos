@@ -13079,39 +13079,39 @@
  },
  "grandes": {
   "2026": {
-   "total_fuente": 20937,
+   "total_fuente": 21008,
    "lista": "subvenciones-2026.json",
-   "beneficiarios": 20937,
-   "total": 22904352040.9,
+   "beneficiarios": 21008,
+   "total": 22988307873.49,
    "minimo": 100000.0,
    "por_tipo": {
     "P": [
-     5485,
-     6799602578.46
+     5486,
+     6831527054.49
     ],
     "B": [
-     6806,
-     4907576453.47
+     6839,
+     4911238041.66
     ],
     "Q": [
-     462,
-     4187861302.53
+     463,
+     4190078920.35
     ],
     "A": [
-     1493,
-     2740008777.98
+     1498,
+     2741357025.32
     ],
     "G": [
-     4371,
-     2686463497.11
+     4390,
+     2727908576.16
     ],
     "S": [
      51,
      483942233.24
     ],
     "F": [
-     723,
-     355609183.59
+     726,
+     356042468.76
     ],
     "otro": [
      160,
@@ -13122,12 +13122,12 @@
      196022349.08
     ],
     "R": [
-     334,
-     144187987.92
+     335,
+     145901196.65
     ],
     "E": [
-     287,
-     54291281.56
+     295,
+     55485023.81
     ],
     "N": [
      16,
@@ -13139,7 +13139,7 @@
     ],
     "U": [
      7,
-     21072043.05
+     21090631.06
     ],
     "W": [
      5,
@@ -13153,13 +13153,13 @@
    "top": [
     [
      "Q4618001D",
-     "UNIVERSIDAD DE VALENCIA",
-     450969125.43
+     "UNIVERSITAT DE VALENCIA - ESTUDI GENERAL",
+     451151506.23
     ],
     [
      "Q4618002B",
-     "UNIVERSIDAD POLITECNICA DE VALENCIA",
-     350632537.75
+     "UNIVERSITAT POLITECNICA DE VALENCIA",
+     350974217.75
     ],
     [
      "B56937444",
@@ -13168,8 +13168,8 @@
     ],
     [
      "Q2818002D",
-     "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE",
-     302184134.45
+     "INVESTIGACIONES CIENTIFICAS CONSEJO SUPERIOR",
+     302214134.45
     ],
     [
      "A95934485",
@@ -13179,11 +13179,11 @@
     [
      "Q0332001G",
      "UNIVERSIDAD DE ALICANTE",
-     236257120.59
+     236297120.59
     ],
     [
      "S3511001D",
-     "COMUNIDAD AUTÓNOMA DE CANARIAS",
+     "COMUNIDAD AUTONOMA DE CANARIAS",
      235562255.55
     ],
     [
@@ -13193,7 +13193,7 @@
     ],
     [
      "B85771269",
-     "CEMEX ESPANA OPERACIONES S L U",
+     "CEMEX ESPAÑA OPERACIONES S.L.U",
      200146751.23
     ],
     [
@@ -13228,7 +13228,7 @@
     ],
     [
      "Q6250003H",
-     "UNIVERSIDAD JAUME I DE CASTELLON",
+     "UNIVERSIDAD JAUME I DE CASTELLÓ",
      127036845.93
     ],
     [
@@ -13243,8 +13243,8 @@
     ],
     [
      "Q5350015C",
-     "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
-     116999535.62
+     "UNIVERSIDAD MIGUEL HERNÁNDEZ",
+     117039535.62
     ],
     [
      "Q1567003G",
@@ -13263,12 +13263,12 @@
     ],
     [
      "P2305000H",
-     "AYUNTAMIENTO DE JAEN",
+     "EXCMO. AYTO. DE JAEN",
      88787163.29
     ],
     [
      "Q5856176B",
-     "CONSELL DE L'ADVOCACIA CATALANA",
+     "CONSELL DELS ILTRES COL.LEGIS D ADVOCATS DE CATALUNYA CCT",
      83053370.93
     ],
     [
@@ -13288,7 +13288,7 @@
     ],
     [
      "B84172790",
-     "OLIVENTO S.L.U.",
+     "OLIVENTO, S.L.U.",
      69879742.0
     ],
     [
@@ -13297,18 +13297,18 @@
      67088970.75
     ],
     [
+     "Q2866001G",
+     "CRUZ ROJA ESPAÑOLA",
+     66526503.89
+    ],
+    [
      "P1101900G",
      "AYUNTAMIENTO DE GRAZALEMA",
      66143332.94
     ],
     [
-     "Q2866001G",
-     "CRUZ ROJA ESPAÑOLA",
-     65225637.26
-    ],
-    [
      "S0711001H",
-     "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+     "COMUNIDAD AUTONOMA DE LAS ISLAS BALEARES",
      63883320.48
     ],
     [
@@ -13328,7 +13328,7 @@
     ],
     [
      "P3500001G",
-     "CABILDO INSULAR DE GRAN CANARIA",
+     "CABILDO INSULAR DE GRAN CANARIA CABILDO DE GRAN CANARIA",
      61443939.74
     ],
     [
@@ -13338,7 +13338,7 @@
     ],
     [
      "A33473752",
-     "EDP ESPAÑA SA",
+     "SINAE (HIDROELÉCTRICA DEL CANTÁBRICO, S.A.) (EDP ESPAÑA S.A.)",
      59210950.05
     ],
     [
@@ -13358,7 +13358,7 @@
     ],
     [
      "P1103300H",
-     "AYUNTAMIENTO DE SAN ROQUE",
+     "AYUNTAMIENTO SAN ROQUE",
      55583179.65
     ],
     [
@@ -13383,12 +13383,12 @@
     ],
     [
      "Q1267007A",
-     "AUTORIDAD PORTUARIA DE CASTELLÓN",
+     "AP CASTELLÓN",
      50833000.0
     ],
     [
      "A28637304",
-     "AGRUP.ESP.E.ASEG.SEG.AGR.C.,SA.",
+     "AGRUPACION ESPAÑOLA DE ENTIDADES ASEGURADORAS DE LOS SEGUROS AGRARIOS COMBINADOS SA",
      50251909.67
     ],
     [
@@ -13408,12 +13408,12 @@
     ],
     [
      "G60667813",
-     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE",
+     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE CATALUNYA",
      48706894.14
     ],
     [
      "A07152515",
-     "EMPRESA MUNICIPAL DE TRANSPORTS URBANS DE PALMA DE MALLORCA S.A",
+     "E.M.T. URBANS DE PALMA DE MALLORCA, S.A.",
      47392552.26
     ],
     [
@@ -13433,7 +13433,7 @@
     ],
     [
      "B84160423",
-     "NATURGY RENOVABLES S.L.U.",
+     "NATURGY RENOVABLES SL",
      41365284.0
     ],
     [
@@ -13443,7 +13443,7 @@
     ],
     [
      "Q8650002B",
-     "UNIVERSIDAD DE VIGO",
+     "UNIVERSIDADE DE VIGO",
      40822835.53
     ],
     [
@@ -13458,7 +13458,7 @@
     ],
     [
      "A60437845",
-     "COGENERACION UFIC. S.A.",
+     "COGENERACION UFIC SA",
      37760791.0
     ],
     [
@@ -13473,12 +13473,12 @@
     ],
     [
      "A35092683",
-     "GUAGUAS MUNICIPALES S.A.",
+     "GUAGUAS MUNICIPALES SA",
      36323215.42
     ],
     [
      "P1103800G",
-     "AYUNTAMIENTO DE UBRIQUE",
+     "AYUNTAMIENTO UBRIQUE",
      35660367.41
     ],
     [
@@ -13498,7 +13498,7 @@
     ],
     [
      "A47000518",
-     "RENAULT ESPAÑA, S.A.",
+     "RENAULT ESPAÑA S.A.",
      34857688.72
     ],
     [
@@ -13518,22 +13518,22 @@
     ],
     [
      "P1102700J",
-     "AYUNTAMIENTO DE EL PUERTO DE SANTA MARIA",
+     "AYUNTAMIENTO DE EL PUERTO DE SANTAMARIA",
      31502008.12
     ],
     [
      "P4100000A",
-     "DIPUTACION DE SEVILLA",
+     "DIPUTACIÓN PROVINCIAL DE SEVILLA",
      30775026.93
     ],
     [
      "Q0818003F",
-     "UNIVERSITAT POLITÈCNICA DE CATALUNYA",
+     "UNIVERSIDAD POLITECNICA DE CATALUÑA",
      30338234.92
     ],
     [
      "A31768138",
-     "ACCIONA GENERACIÓN RENOVABLE, S.A.",
+     "ACCIONA GENERACIÓN RENOVABLE SA",
      30214967.22
     ],
     [
@@ -13548,12 +13548,12 @@
     ],
     [
      "Q3500385D",
-     "PLATAFORMA OCEÁNICA DE CANARIAS (PLOCAN)",
+     "CONSORCIO DIS CONS EQUI EXPL PLAT OCEA C",
      29896140.0
     ],
     [
      "Q6550005J",
-     "UNIVERSIDA DE DA CORUÑA",
+     "UNIVERSIDADE DA CORUÑA",
      29830875.24
     ],
     [
@@ -13573,7 +13573,7 @@
     ],
     [
      "B27274588",
-     "GALICIA VENTO. S.L.",
+     "GALICIA VENTO, S.L.",
      27957760.0
     ],
     [
@@ -13633,17 +13633,17 @@
     ],
     [
      "Q4367131B",
-     "AUTORITAT PORTUARIA DE TARRAGONA",
+     "AUTORIDAD PORTUARIA DE TARRAGONA",
      24000000.0
     ],
     [
      "G28570927",
-     "PARTIDO POPULAR",
+     "PARTIDO POPULAR/ELECCIONES",
      23650008.86
     ],
     [
      "Q2818029G",
-     "UNIVERSIDAD CARLOS III",
+     "UNIVERSIDAD CARLOS III DE MADRID",
      23436233.52
     ],
     [
@@ -13656,48 +13656,48 @@
     "fichero": "subvenciones-motivos-2026.json",
     "beneficiarios": 1000,
     "puestos": 1000,
-    "importe": 13618344178.06,
-    "cobertura": 0.5946,
+    "importe": 13637940908.9,
+    "cobertura": 0.5933,
     "por_finalidad": {
-     "Industria y Energía": 3923202736.53,
-     "Infraestructuras": 1980115050.83,
-     "Educación": 1965629575.7,
-     "Investigación, desarrollo e innovación": 1777816833.92,
+     "Industria y Energía": 3913402041.56,
+     "Infraestructuras": 1977656745.8,
+     "Educación": 1967549955.53,
+     "Investigación, desarrollo e innovación": 1778441794.72,
      "Subvenciones al transporte": 959841742.51,
-     "Otras actuaciones de carácter económico": 732820907.46,
-     "Fomento del Empleo": 513138381.59,
-     "Servicios Sociales y Promoción Social": 280805380.63,
-     "Otras Prestaciones económicas": 238944084.8,
+     "Otras actuaciones de carácter económico": 736054018.18,
+     "Fomento del Empleo": 514853895.32,
+     "Servicios Sociales y Promoción Social": 284339252.74,
+     "Otras Prestaciones económicas": 238970807.45,
      "Justicia": 235836842.4,
-     "Agricultura, Pesca y Alimentación": 219089903.47,
-     "Cultura": 175259534.86,
-     "Comercio, Turismo y Pymes": 168467779.74,
-     "Sanidad": 165096611.83,
-     "Cooperación internacional para el desarrollo y cultural": 100843115.48,
-     "Acceso a la vivienda y fomento de la edificación": 72504020.37,
-     "Sin clasificar (convocatorias pequeñas)": 44978177.16,
-     "Desempleo": 33041388.16,
-     "Seguridad Ciudadana e Instituciones Penitenciarias": 30912110.62
+     "Agricultura, Pesca y Alimentación": 216262375.03,
+     "Cultura": 175483093.36,
+     "Comercio, Turismo y Pymes": 168465695.64,
+     "Sanidad": 165120415.02,
+     "Cooperación internacional para el desarrollo y cultural": 123437428.8,
+     "Acceso a la vivienda y fomento de la edificación": 72845109.72,
+     "Sin clasificar (convocatorias pequeñas)": 45292870.87,
+     "Desempleo": 33161662.63,
+     "Seguridad Ciudadana e Instituciones Penitenciarias": 30925161.62
     },
     "por_instrumento": {
-     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 13506474819.1,
+     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 13526071549.94,
      "PRÉSTAMO": 108716138.8,
      "OTROS INSTRUMENTOS DE AYUDA": 1695429.97,
      "GARANTÍA": 1199576.65,
      "VENTAJA FISCAL": 258213.54
     },
     "por_administracion": {
-     "ESTADO": 8538387083.54,
-     "AUTONOMICA": 4296589368.42,
-     "LOCAL": 782955900.76,
+     "ESTADO": 8531198475.99,
+     "AUTONOMICA": 4322490317.83,
+     "LOCAL": 783840289.74,
      "OTROS": 411825.34
     },
     "por_procedimiento": {
-     "Concesión directa": 8860203694.77,
-     "Concurrencia competitiva": 4713162306.13,
-     "Sin clasificar (convocatorias pequeñas)": 44978177.16
+     "Concesión directa": 8863424062.18,
+     "Concurrencia competitiva": 4729223975.85,
+     "Sin clasificar (convocatorias pequeñas)": 45292870.87
     },
-    "mrr": 3864435848.19,
+    "mrr": 3855684144.35,
     "convocatorias": [
      [
       "896524",
@@ -13766,16 +13766,16 @@
       1
      ],
      [
-      "877068",
-      "Segunda convocatoria del programa de incentivos de proyectos innovadores de energías renovables y almacenamiento, así como la implantación de sistemas térmicos renovables (energías renovables innovadoras).Programa 1: instalaciones agrivoltaicas con almace",
-      165515358.12,
-      22
-     ],
-     [
       "877869",
       "Segunda convocatoria de ayudas para proyectos innovadores de almacenamiento energético mediante bombeo reversible en el marco del Plan de Recuperación, Transformación y Resiliencia – Financiado por la Unión Europea – Next GenerationEU.",
       165000000.0,
       7
+     ],
+     [
+      "877068",
+      "Segunda convocatoria del programa de incentivos de proyectos innovadores de energías renovables y almacenamiento, así como la implantación de sistemas térmicos renovables (energías renovables innovadoras).Programa 1: instalaciones agrivoltaicas con almace",
+      162563402.28,
+      21
      ],
      [
       "859556",
@@ -13846,7 +13846,7 @@
      [
       "880353",
       "CONVOCATORIA INSTRUMENTAL 2026. ACCIÓN DE COOPERACIÓN LOCAL",
-      99395621.3,
+      99698717.33,
       41
      ],
      [
@@ -13883,31 +13883,31 @@
    }
   },
   "2025": {
-   "total_fuente": 33459,
+   "total_fuente": 33462,
    "lista": "subvenciones-2025.json",
-   "beneficiarios": 33459,
-   "total": 38753046173.15,
+   "beneficiarios": 33462,
+   "total": 38752832411.26,
    "minimo": 100000.0,
    "por_tipo": {
     "P": [
      6312,
-     10722861466.32
+     10721087132.1
     ],
     "B": [
-     11964,
-     8563839419.83
+     11966,
+     8564549700.58
     ],
     "A": [
      2565,
-     5248588848.04
+     5248632898.04
     ],
     "G": [
-     6885,
-     4900242624.37
+     6886,
+     4900686075.38
     ],
     "Q": [
      848,
-     4849516384.68
+     4849548850.32
     ],
     "S": [
      131,
@@ -13915,7 +13915,7 @@
     ],
     "F": [
      1365,
-     717989160.76
+     718239835.73
     ],
     "H": [
      1599,
@@ -13923,7 +13923,7 @@
     ],
     "R": [
      585,
-     309190023.53
+     309282573.53
     ],
     "otro": [
      218,
@@ -13935,11 +13935,11 @@
     ],
     "E": [
      542,
-     101838561.56
+     101834076.38
     ],
     "J": [
      377,
-     60407802.23
+     60399387.37
     ],
     "U": [
      16,
@@ -13965,37 +13965,37 @@
    "top": [
     [
      "A85309219",
-     "RED ELECTRICA DE ESPAÑA, SA",
+     "RED ELECTRICA DE ESPAÑA SA",
      761946962.65
     ],
     [
      "S0811001G",
-     "NEUS CORTES VILA-SECA DIRECTORA DEL CA",
+     "GENERALITAT DE CATALUÑA",
      588795229.29
     ],
     [
      "Q4618001D",
-     "UNIVERSIDAD DE VALENCIA",
+     "UNIVERSITAT DE VALENCIA - ESTUDI GENERAL",
      448680736.24
     ],
     [
      "S3511001D",
-     "COMUNIDAD AUTÓNOMA DE CANARIAS",
+     "COMUNIDAD AUTONOMA DE CANARIAS",
      379811212.1
     ],
     [
      "Q4618002B",
-     "UNIVERSIDAD POLITECNICA DE VALENCIA",
+     "UNIVERSITAT POLITECNICA DE VALENCIA",
      361392384.98
     ],
     [
      "Q2818002D",
-     "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE",
+     "INVESTIGACIONES CIENTIFICAS CONSEJO SUPERIOR",
      327216159.07
     ],
     [
      "P4625200C",
-     "AYUNTAMIENTO DE VALENCIA",
+     "AYUNTAMIENTO DE VALÈNCIA",
      298548787.0
     ],
     [
@@ -14026,11 +14026,11 @@
     [
      "Q2866001G",
      "CRUZ ROJA ESPAÑOLA",
-     212457884.38
+     212374618.18
     ],
     [
      "P4618800I",
-     "AYUNTAMIENTO DE PAIPORTA (VALENCIA)",
+     "AYUNTAMIENTO DE PAIPORTA",
      212232506.02
     ],
     [
@@ -14040,7 +14040,7 @@
     ],
     [
      "Q1800796C",
-     "CONSORCIO PARA EL IMPULSO DE LA CONSTRUCCION EN ESPAÑA DE LA INFRAESTRUCTURA CIENTIFICO-TECNICA IFMIF-DONES",
+     "CONSORCIO IFMIF-DONES ESPAÑA",
      189520534.42
     ],
     [
@@ -14065,7 +14065,7 @@
     ],
     [
      "P5030300G",
-     "AYUNTAMIENTO DE ZARAGOZA",
+     "AYTO. ZARAGOZA (TESORERIA)",
      142157348.39
     ],
     [
@@ -14095,8 +14095,8 @@
     ],
     [
      "Q6250003H",
-     "UNIVERSIDAD JAUME I DE CASTELLON",
-     124430321.01
+     "UNIVERSIDAD JAUME I DE CASTELLÓ",
+     124546052.85
     ],
     [
      "S4611001A",
@@ -14105,17 +14105,17 @@
     ],
     [
      "Q5350015C",
-     "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+     "UNIVERSIDAD MIGUEL HERNÁNDEZ",
      114824419.29
     ],
     [
      "S0711001H",
-     "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+     "COMUNIDAD AUTONOMA DE LAS ISLAS BALEARES",
      108559626.03
     ],
     [
      "A78923125",
-     "TELEFONICA MOVILES ESPAÑA . SA UNIPERSONAL",
+     "TELEFONICA MOVILES ESPAÑA SA",
      105644394.04
     ],
     [
@@ -14125,7 +14125,7 @@
     ],
     [
      "B84160423",
-     "NATURGY RENOVABLES S.L.U.",
+     "NATURGY RENOVABLES SL",
      98280189.3
     ],
     [
@@ -14175,7 +14175,7 @@
     ],
     [
      "S4833001C",
-     "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+     "COLEGIO PUBLICO LARREA",
      79759608.19
     ],
     [
@@ -14191,7 +14191,7 @@
     [
      "P4619500D",
      "AYUNTAMIENTO DE PICANYA",
-     77492593.21
+     77485810.03
     ],
     [
      "Q2818014I",
@@ -14200,23 +14200,23 @@
     ],
     [
      "B84196997",
-     "GNERA ENERGÍA Y TECNOLOGÍA SL",
+     "GNERA ENERGIA Y TECNOLOGIA, S.L.",
      76999032.05
     ],
     [
      "A46000477",
-     "AGUAS DE VALENCIA S.A.",
+     "AGUAS DE VALENCIA, S.A.",
      76479881.32
     ],
     [
      "Q5856176B",
-     "CONSELL DE L'ADVOCACIA CATALANA",
+     "CONSELL DELS ILTRES COL.LEGIS D ADVOCATS DE CATALUNYA CCT",
      74258182.37
     ],
     [
      "P4616700C",
      "AYUNTAMIENTO DE MASSANASSA",
-     72698595.54
+     72615095.54
     ],
     [
      "Q0818001J",
@@ -14225,7 +14225,7 @@
     ],
     [
      "P3500001G",
-     "CABILDO INSULAR DE GRAN CANARIA",
+     "CABILDO INSULAR DE GRAN CANARIA CABILDO DE GRAN CANARIA",
      70324063.95
     ],
     [
@@ -14235,7 +14235,7 @@
     ],
     [
      "P0801900B",
-     "AJUNTAMENT DE BARCELONA",
+     "AYUNTAMIENTO DE BARCELONA",
      69132571.92
     ],
     [
@@ -14250,7 +14250,7 @@
     ],
     [
      "A82689753",
-     "ASTURIANA DE ZINC, S.A.",
+     "ASTURIANA DE ZINC SA.",
      66295902.0
     ],
     [
@@ -14260,12 +14260,12 @@
     ],
     [
      "A82009812",
-     "ORANGE ESPAGNE, S.A.",
+     "ORANGE ESPAGNE S.A.",
      65289753.55
     ],
     [
      "G60667813",
-     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE",
+     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE CATALUNYA",
      64910109.65
     ],
     [
@@ -14285,12 +14285,12 @@
     ],
     [
      "A95075586",
-     "IBERDROLA GENERACION, S.A.",
+     "IBERDROLA GENERACION,S.A.U",
      62521205.42
     ],
     [
      "P4600000F",
-     "DIPUTACION DE VALENCIA",
+     "DIPUTACIÓN DE VALENCIA",
      61177009.45
     ],
     [
@@ -14310,12 +14310,12 @@
     ],
     [
      "A07152515",
-     "EMPRESA MUNICIPAL DE TRANSPORTS URBANS DE PALMA DE MALLORCA S.A",
+     "E.M.T. URBANS DE PALMA DE MALLORCA, S.A.",
      58912858.61
     ],
     [
      "B88532163",
-     "GREEN CAPITAL DEVELOPMENT 52, S.L.",
+     "GREEN CAPITAL DEVELOPMENT 52 SL",
      57905446.09
     ],
     [
@@ -14325,17 +14325,17 @@
     ],
     [
      "A47000518",
-     "RENAULT ESPAÑA, S.A.",
+     "RENAULT ESPAÑA S.A.",
      56801152.16
     ],
     [
      "A32259541",
-     "IBERDROLA RENOVABLES GALICIA. S.A.",
+     "IBERDROLA RENOVABLES GALICIA SA",
      56508822.99
     ],
     [
      "P4622500I",
-     "AYUNTAMIENTO DE SEDAVI",
+     "AYUNTAMIENTO DE SEDAVÍ",
      56061528.62
     ],
     [
@@ -14346,7 +14346,7 @@
     [
      "P0306500J",
      "AYUNTAMIENTO DE ELCHE",
-     55093482.87
+     55083391.63
     ],
     [
      "P4605400C",
@@ -14355,8 +14355,8 @@
     ],
     [
      "B28051993",
-     "GLOBAL OMNIUM INVERSIONES SL",
-     53257189.39
+     "GLOBAL OMNIUM INVERSIONES, SL",
+     53259389.39
     ],
     [
      "B67683326",
@@ -14365,7 +14365,7 @@
     ],
     [
      "Q8650002B",
-     "UNIVERSIDAD DE VIGO",
+     "UNIVERSIDADE DE VIGO",
      52575027.05
     ],
     [
@@ -14400,12 +14400,12 @@
     ],
     [
      "A82104001",
-     "IBERENOVA PROMOCIONES, S.A.U.",
+     "IBERENOVA PROMOCIONES, S.A.",
      49518354.69
     ],
     [
      "A81046856",
-     "ARCELORMITTAL ESPAÑA, S.A.",
+     "ARCELORMITTAL ESPAÑA SA",
      48681175.99
     ],
     [
@@ -14440,7 +14440,7 @@
     ],
     [
      "A28637304",
-     "AGRUP.ESP.E.ASEG.SEG.AGR.C.,SA.",
+     "AGRUPACION ESPAÑOLA DE ENTIDADES ASEGURADORAS DE LOS SEGUROS AGRARIOS COMBINADOS SA",
      44420575.99
     ],
     [
@@ -14460,7 +14460,7 @@
     ],
     [
      "F35267160",
-     "SDAD.COOP.AUTOTAXI Y AUTOTURISMO SAN MARCIAL",
+     "SOC COOP DEL AUTOTAXI Y AUTOTURISMO DE LTE SAN MARCIAL",
      43491069.0
     ]
    ],
@@ -14468,31 +14468,31 @@
     "fichero": "subvenciones-motivos-2025.json",
     "beneficiarios": 995,
     "puestos": 1000,
-    "importe": 21809780309.47,
+    "importe": 21808631894.25,
     "cobertura": 0.5628,
     "por_finalidad": {
      "Industria y Energía": 6342255742.31,
      "Infraestructuras": 3266684594.43,
-     "Investigación, desarrollo e innovación": 2547432831.79,
-     "Educación": 1922573651.42,
+     "Investigación, desarrollo e innovación": 2547548563.63,
+     "Educación": 1923920651.42,
      "Servicios Sociales y Promoción Social": 1901069675.3,
-     "Otras actuaciones de carácter económico": 1616970649.83,
+     "Otras actuaciones de carácter económico": 1616072605.27,
      "Subvenciones al transporte": 1387190083.81,
-     "Fomento del Empleo": 796431472.52,
+     "Fomento del Empleo": 796146670.02,
      "Cultura": 345308711.93,
-     "Agricultura, Pesca y Alimentación": 301899586.32,
+     "Agricultura, Pesca y Alimentación": 301816086.32,
      "Otras Prestaciones económicas": 289062254.25,
      "Justicia": 231206991.83,
      "Acceso a la vivienda y fomento de la edificación": 231030113.02,
      "Cooperación internacional para el desarrollo y cultural": 199683942.29,
      "Comercio, Turismo y Pymes": 195679723.43,
-     "Sin clasificar (convocatorias pequeñas)": 86890203.98,
+     "Sin clasificar (convocatorias pequeñas)": 85545403.98,
      "Sanidad": 64649991.74,
      "Seguridad Ciudadana e Instituciones Penitenciarias": 51926204.03,
      "Desempleo": 31833885.24
     },
     "por_instrumento": {
-     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 20915958892.31,
+     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 20914810477.09,
      "VENTAJA FISCAL": 609675373.16,
      "PRÉSTAMO": 267817749.12,
      "OTROS INSTRUMENTOS DE AYUDA": 15698126.53,
@@ -14500,16 +14500,16 @@
     },
     "por_administracion": {
      "ESTADO": 14074754534.96,
-     "AUTONOMICA": 6727189697.33,
-     "LOCAL": 1005554531.98,
+     "AUTONOMICA": 6726939326.67,
+     "LOCAL": 1004656487.42,
      "OTROS": 2281545.2
     },
     "por_procedimiento": {
-     "Concesión directa": 14772335749.98,
-     "Concurrencia competitiva": 6950554355.51,
-     "Sin clasificar (convocatorias pequeñas)": 86890203.98
+     "Concesión directa": 14771437705.42,
+     "Concurrencia competitiva": 6951648784.85,
+     "Sin clasificar (convocatorias pequeñas)": 85545403.98
     },
-    "mrr": 4891361378.65,
+    "mrr": 4891277878.65,
     "convocatorias": [
      [
       "813044",
@@ -14616,7 +14616,7 @@
      [
       "807475",
       "Convocatoria instrumental 2025. Acción de cooperación local",
-      225472993.43,
+      224574948.87,
       30
      ],
      [
@@ -14698,20 +14698,20 @@
    "total_fuente": 33865,
    "lista": "subvenciones-2024.json",
    "beneficiarios": 33865,
-   "total": 33649980260.43,
+   "total": 33649261274.44,
    "minimo": 100000.0,
    "por_tipo": {
     "P": [
      6459,
-     8221390677.46
+     8220834460.95
     ],
     "B": [
      12140,
-     7237461798.21
+     7237497708.21
     ],
     "G": [
      6462,
-     5229073207.52
+     5228882977.81
     ],
     "A": [
      2669,
@@ -14719,7 +14719,7 @@
     ],
     "Q": [
      796,
-     4494457537.37
+     4494449087.6
     ],
     "S": [
      128,
@@ -14777,22 +14777,22 @@
    "top": [
     [
      "Q4618001D",
-     "UNIVERSIDAD DE VALENCIA",
+     "UNIVERSITAT DE VALENCIA - ESTUDI GENERAL",
      494385628.7
     ],
     [
      "Q2818002D",
-     "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE",
-     386958487.86
+     "INVESTIGACIONES CIENTIFICAS CONSEJO SUPERIOR",
+     386950038.09
     ],
     [
      "Q4618002B",
-     "UNIVERSIDAD POLITECNICA DE VALENCIA",
+     "UNIVERSITAT POLITECNICA DE VALENCIA",
      376962519.91
     ],
     [
      "A78923125",
-     "TELEFONICA MOVILES ESPAÑA . SA UNIPERSONAL",
+     "TELEFONICA MOVILES ESPAÑA SA",
      298399346.34
     ],
     [
@@ -14822,27 +14822,27 @@
     ],
     [
      "Q6250003H",
-     "UNIVERSIDAD JAUME I DE CASTELLON",
+     "UNIVERSIDAD JAUME I DE CASTELLÓ",
      155327736.48
     ],
     [
      "A16952764",
-     "POWERCO BATTERY SPAIN SA.",
+     "POWER HOLDCO SPAIN SA",
      152860637.07
     ],
     [
      "S3511001D",
-     "COMUNIDAD AUTÓNOMA DE CANARIAS",
+     "COMUNIDAD AUTONOMA DE CANARIAS",
      146487493.5
     ],
     [
      "S0811001G",
-     "NEUS CORTES VILA-SECA DIRECTORA DEL CA",
+     "GENERALITAT DE CATALUÑA",
      143916084.64
     ],
     [
      "Q5350015C",
-     "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+     "UNIVERSIDAD MIGUEL HERNÁNDEZ",
      136188170.7
     ],
     [
@@ -14852,7 +14852,7 @@
     ],
     [
      "A82009812",
-     "ORANGE ESPAGNE, S.A.",
+     "ORANGE ESPAGNE S.A.",
      118757945.91
     ],
     [
@@ -14862,7 +14862,7 @@
     ],
     [
      "A79380465",
-     "MERCEDES BENZ ESPAÑA, S.A.",
+     "MERCEDES-BENZ ESPAÑA, S.A.",
      104488606.32
     ],
     [
@@ -14877,7 +14877,7 @@
     ],
     [
      "A28047223",
-     "REPSOL PETROLEO S.A.",
+     "REPSOL PETROLEO SA",
      87237699.37
     ],
     [
@@ -14892,12 +14892,12 @@
     ],
     [
      "B50629187",
-     "STELLANTIS ESPAÑA, S.L",
+     "STELLANTIS ESPAÑA, S.L.",
      84872990.98
     ],
     [
      "P3500001G",
-     "CABILDO INSULAR DE GRAN CANARIA",
+     "CABILDO INSULAR DE GRAN CANARIA CABILDO DE GRAN CANARIA",
      82898349.33
     ],
     [
@@ -14912,12 +14912,12 @@
     ],
     [
      "G84410158",
-     "FUNDACIÓN CIBERVOLUNTARIOS",
+     "FUNDACION CIBERVOLUNTARIOS",
      76638598.53
     ],
     [
      "Q5856176B",
-     "CONSELL DE L'ADVOCACIA CATALANA",
+     "CONSELL DELS ILTRES COL.LEGIS D ADVOCATS DE CATALUNYA CCT",
      71017728.22
     ],
     [
@@ -14937,7 +14937,7 @@
     ],
     [
      "A80907397",
-     "VODAFONE ESPANA, S.A.",
+     "VODAFONE ESPAÑA SAU",
      66103279.14
     ],
     [
@@ -14972,7 +14972,7 @@
     ],
     [
      "A47000518",
-     "RENAULT ESPAÑA, S.A.",
+     "RENAULT ESPAÑA S.A.",
      57119283.11
     ],
     [
@@ -14982,12 +14982,12 @@
     ],
     [
      "Q2818029G",
-     "UNIVERSIDAD CARLOS III",
+     "UNIVERSIDAD CARLOS III DE MADRID",
      54015978.92
     ],
     [
      "Q0818003F",
-     "UNIVERSITAT POLITÈCNICA DE CATALUNYA",
+     "UNIVERSIDAD POLITECNICA DE CATALUÑA",
      53862591.29
     ],
     [
@@ -14997,7 +14997,7 @@
     ],
     [
      "Q9655132J",
-     "INSTITUT VALENCIÂ DE CULTURA",
+     "INSTITUT VALENCIÀ DE CULTURA",
      52953038.3
     ],
     [
@@ -15007,7 +15007,7 @@
     ],
     [
      "Q8650002B",
-     "UNIVERSIDAD DE VIGO",
+     "UNIVERSIDADE DE VIGO",
      52323028.18
     ],
     [
@@ -15022,7 +15022,7 @@
     ],
     [
      "G15852981",
-     "FUNDACION PÚBLICA GALLEGA CENTRO TECNOLOGICO DE SUPERCOMPUTACION DE GALICIA",
+     "CESGA",
      51420964.0
     ],
     [
@@ -15032,12 +15032,12 @@
     ],
     [
      "G60667813",
-     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE",
+     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE CATALUNYA",
      50598228.81
     ],
     [
      "A97516058",
-     "STADLER RAIL VALENCIA S.A.U",
+     "STADLER RAIL VALENCIA SA",
      50010559.75
     ],
     [
@@ -15057,7 +15057,7 @@
     ],
     [
      "A28003119",
-     "MOEVE, S.A.",
+     "MOEVE SA",
      46516432.37
     ],
     [
@@ -15077,7 +15077,7 @@
     ],
     [
      "A82689753",
-     "ASTURIANA DE ZINC, S.A.",
+     "ASTURIANA DE ZINC SA.",
      42458501.68
     ],
     [
@@ -15097,12 +15097,12 @@
     ],
     [
      "P4625200C",
-     "AYUNTAMIENTO DE VALENCIA",
+     "AYUNTAMIENTO DE VALÈNCIA",
      40114723.96
     ],
     [
      "S4833001C",
-     "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+     "COLEGIO PUBLICO LARREA",
      39850660.96
     ],
     [
@@ -15117,7 +15117,7 @@
     ],
     [
      "Q6550005J",
-     "UNIVERSIDA DE DA CORUÑA",
+     "UNIVERSIDADE DA CORUÑA",
      38955803.24
     ],
     [
@@ -15132,22 +15132,22 @@
     ],
     [
      "A28637304",
-     "AGRUP.ESP.E.ASEG.SEG.AGR.C.,SA.",
+     "AGRUPACION ESPAÑOLA DE ENTIDADES ASEGURADORAS DE LOS SEGUROS AGRARIOS COMBINADOS SA",
      38137857.91
     ],
     [
      "A81046856",
-     "ARCELORMITTAL ESPAÑA, S.A.",
+     "ARCELORMITTAL ESPAÑA SA",
      38075971.28
     ],
     [
      "A35092683",
-     "GUAGUAS MUNICIPALES S.A.",
+     "GUAGUAS MUNICIPALES SA",
      37387817.04
     ],
     [
      "B85324150",
-     "TERMOSOLAR PALMA SAETILLA, S.L.",
+     "TERMOSOLAR PALMA SAETILLA SL UNIPERSONAL",
      37112720.49
     ],
     [
@@ -15162,7 +15162,7 @@
     ],
     [
      "S4711001J",
-     "JUNTA DE CASTILLA Y LEON-SERVICIOS CENTRALES",
+     "JUNTA DE CASTILLA Y LEON - SERVICIOS CENTRALES",
      35114872.02
     ],
     [
@@ -15207,7 +15207,7 @@
     ],
     [
      "P2200015B",
-     "MANCOMUNIDAD SERV MUNIC ALTO VALLE",
+     "MANCOMUNIDAD DEL ALTO VALLE DEL ARAGON",
      31355988.19
     ],
     [
@@ -15227,7 +15227,7 @@
     ],
     [
      "P1400000D",
-     "DIPUTACION DE CORDOBA",
+     "DIPUTACIÓN DE CÓRDOBA",
      30424881.97
     ],
     [
@@ -15237,17 +15237,17 @@
     ],
     [
      "B79110482",
-     "ATLANTIC COPPER SL",
+     "ATLANTIC COPPER, S.L.U.",
      30041146.32
     ],
     [
      "Q4818001B",
-     "EUSKAL HERRIKO UNIBERTSITATEA",
+     "UNIVERSIDAD PAIS VASCO",
      29905321.37
     ],
     [
      "S3333001J",
-     "PRINCIPADO DE ASTURIAS",
+     "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
      29718337.47
     ],
     [
@@ -15267,12 +15267,12 @@
     ],
     [
      "B93583615",
-     "CLEAN SUSTAINABLE ENERGY CLM S.L",
+     "CLEAN SUSTAINABLE ENERGY CASTILLA-LA MANCHA, S.L.",
      28740838.63
     ],
     [
      "P2900000G",
-     "DIPUTACION DE MALAGA",
+     "DIPUTACIÓN PROVINCIAL (RESIDENCIA S. CARLOS)",
      28241294.0
     ]
    ],
@@ -15280,14 +15280,14 @@
     "fichero": "subvenciones-motivos-2024.json",
     "beneficiarios": 997,
     "puestos": 1000,
-    "importe": 16869531615.35,
+    "importe": 16869189823.77,
     "cobertura": 0.5013,
     "por_finalidad": {
      "Industria y Energía": 5107034521.83,
-     "Investigación, desarrollo e innovación": 2711349937.66,
+     "Investigación, desarrollo e innovación": 2711151666.63,
      "Educación": 1839295342.85,
      "Infraestructuras": 1300487951.43,
-     "Fomento del Empleo": 1072562685.28,
+     "Fomento del Empleo": 1072419164.73,
      "Otras actuaciones de carácter económico": 919653963.45,
      "Servicios Sociales y Promoción Social": 858974811.4,
      "Acceso a la vivienda y fomento de la edificación": 483206462.24,
@@ -15304,7 +15304,7 @@
      "Desempleo": 35339856.56
     },
     "por_instrumento": {
-     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 16481707676.19,
+     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 16481365884.61,
      "PRÉSTAMO": 361865026.41,
      "OTROS INSTRUMENTOS DE AYUDA": 15107958.17,
      "VENTAJA FISCAL": 8686867.27,
@@ -15312,13 +15312,13 @@
     },
     "por_administracion": {
      "ESTADO": 9903966684.8,
-     "AUTONOMICA": 5892264714.67,
+     "AUTONOMICA": 5891922923.09,
      "LOCAL": 1070335682.02,
      "OTROS": 2964533.86
     },
     "por_procedimiento": {
      "Concesión directa": 11262237099.59,
-     "Concurrencia competitiva": 5525338275.63,
+     "Concurrencia competitiva": 5524996484.05,
      "Sin clasificar (convocatorias pequeñas)": 81956240.13
     },
     "mrr": 4602204291.46,
@@ -15510,7 +15510,7 @@
    "total_fuente": 37311,
    "lista": "subvenciones-2023.json",
    "beneficiarios": 37311,
-   "total": 37275116110.02,
+   "total": 37274190538.36,
    "minimo": 100000.0,
    "por_tipo": {
     "B": [
@@ -15519,19 +15519,19 @@
     ],
     "P": [
      6225,
-     8658310667.57
+     8657727815.15
     ],
     "A": [
      3332,
-     5663445145.31
+     5663417963.84
     ],
     "G": [
      6325,
-     5246092348.66
+     5245926468.95
     ],
     "Q": [
      840,
-     4437103075.1
+     4436953417.04
     ],
     "S": [
      139,
@@ -15585,28 +15585,28 @@
    "top": [
     [
      "Q4618001D",
-     "UNIVERSIDAD DE VALENCIA",
-     442392559.72
+     "UNIVERSITAT DE VALENCIA - ESTUDI GENERAL",
+     442368617.25
     ],
     [
      "S0811001G",
-     "NEUS CORTES VILA-SECA DIRECTORA DEL CA",
+     "GENERALITAT DE CATALUÑA",
      354747024.39
     ],
     [
      "P3500001G",
-     "CABILDO INSULAR DE GRAN CANARIA",
+     "CABILDO INSULAR DE GRAN CANARIA CABILDO DE GRAN CANARIA",
      349715417.92
     ],
     [
      "Q4618002B",
-     "UNIVERSIDAD POLITECNICA DE VALENCIA",
-     338027714.51
+     "UNIVERSITAT POLITECNICA DE VALENCIA",
+     338001231.06
     ],
     [
      "Q2818002D",
-     "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE",
-     329947442.76
+     "INVESTIGACIONES CIENTIFICAS CONSEJO SUPERIOR",
+     329897569.36
     ],
     [
      "B09940917",
@@ -15625,7 +15625,7 @@
     ],
     [
      "S3511001D",
-     "COMUNIDAD AUTÓNOMA DE CANARIAS",
+     "COMUNIDAD AUTONOMA DE CANARIAS",
      213810343.67
     ],
     [
@@ -15635,7 +15635,7 @@
     ],
     [
      "A16952764",
-     "POWERCO BATTERY SPAIN SA.",
+     "POWER HOLDCO SPAIN SA",
      201989086.21
     ],
     [
@@ -15645,7 +15645,7 @@
     ],
     [
      "A82018474",
-     "TELEFONICA DE ESPAÑA, S.A.U",
+     "TELEFONICA DE ESPAÑA, S.A.-SOC. UNIP.",
      175366058.24
     ],
     [
@@ -15665,8 +15665,8 @@
     ],
     [
      "Q6250003H",
-     "UNIVERSIDAD JAUME I DE CASTELLON",
-     128792598.71
+     "UNIVERSIDAD JAUME I DE CASTELLÓ",
+     128752245.9
     ],
     [
      "S7800001E",
@@ -15675,8 +15675,8 @@
     ],
     [
      "Q5350015C",
-     "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
-     118893148.4
+     "UNIVERSIDAD MIGUEL HERNÁNDEZ",
+     118884142.47
     ],
     [
      "P3500003C",
@@ -15685,17 +15685,17 @@
     ],
     [
      "P0801900B",
-     "AJUNTAMENT DE BARCELONA",
+     "AYUNTAMIENTO DE BARCELONA",
      117512640.93
     ],
     [
      "A65232357",
-     "ADAMO TELECOM IBERIA, S.A.",
+     "ADAMO TELECOM IBERIA SA",
      117003937.21
     ],
     [
      "B67809673",
-     "OPENCHIP & SOFTWARE TECHNOLOGIES SL",
+     "OPENCHIP & SOFTWARE TECHNOLOGIES, S.L.",
      110999999.7
     ],
     [
@@ -15740,12 +15740,12 @@
     ],
     [
      "S3333001J",
-     "PRINCIPADO DE ASTURIAS",
+     "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
      82033461.75
     ],
     [
      "Q2819009H",
-     "SERVICIO PÚBLICO DE EMPLEO ESTATAL",
+     "SERVICIO PUBLICO DE EMPLEO ESTATAL",
      79656597.67
     ],
     [
@@ -15765,7 +15765,7 @@
     ],
     [
      "S4833001C",
-     "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+     "COLEGIO PUBLICO LARREA",
      75698111.56
     ],
     [
@@ -15785,12 +15785,12 @@
     ],
     [
      "S4711001J",
-     "JUNTA DE CASTILLA Y LEON-SERVICIOS CENTRALES",
+     "JUNTA DE CASTILLA Y LEON - SERVICIOS CENTRALES",
      73616082.89
     ],
     [
      "A86212420",
-     "AENA SME S.A.",
+     "AENA SA",
      72211211.88
     ],
     [
@@ -15800,12 +15800,12 @@
     ],
     [
      "A81046856",
-     "ARCELORMITTAL ESPAÑA, S.A.",
+     "ARCELORMITTAL ESPAÑA SA",
      70760306.47
     ],
     [
      "S0800099D",
-     "BARCELONA SUPERCOMPUTING CENTER CENTRO N",
+     "BARCELONA SUPERCOMPUTING CENTER-CENTRO NACIONAL DE SUPERCOMPUTACION (BSC-CNS)",
      69320208.62
     ],
     [
@@ -15820,17 +15820,17 @@
     ],
     [
      "A28047223",
-     "REPSOL PETROLEO S.A.",
+     "REPSOL PETROLEO SA",
      66380456.36
     ],
     [
      "Q5856176B",
-     "CONSELL DE L'ADVOCACIA CATALANA",
+     "CONSELL DELS ILTRES COL.LEGIS D ADVOCATS DE CATALUNYA CCT",
      66181213.39
     ],
     [
      "A79380465",
-     "MERCEDES BENZ ESPAÑA, S.A.",
+     "MERCEDES-BENZ ESPAÑA, S.A.",
      66011027.84
     ],
     [
@@ -15840,7 +15840,7 @@
     ],
     [
      "B10565489",
-     "LOTTE ENERGY MATERIALS SPAIN S.L.",
+     "LOTTE ENERGY MATERIALS SPAIN, S.L.",
      65062457.15
     ],
     [
@@ -15850,7 +15850,7 @@
     ],
     [
      "P4625200C",
-     "AYUNTAMIENTO DE VALENCIA",
+     "AYUNTAMIENTO DE VALÈNCIA",
      61679269.99
     ],
     [
@@ -15860,17 +15860,17 @@
     ],
     [
      "G58020124",
-     "FUND.UNIVERSITARIA BALMES-UNIV.VIC",
+     "FUNDACIO UNIVERSITARIA BALMES",
      59363452.48
     ],
     [
      "Q9655132J",
-     "INSTITUT VALENCIÂ DE CULTURA",
+     "INSTITUT VALENCIÀ DE CULTURA",
      58069460.0
     ],
     [
      "G08197774",
-     "HOSPITAL SANTA CREU Y SANT PAU",
+     "FUNDACIÓN PRIVADA DE L`HOSPITAL SANTA CREU I SANT PAU",
      57838620.0
     ],
     [
@@ -15880,12 +15880,12 @@
     ],
     [
      "B50629187",
-     "STELLANTIS ESPAÑA, S.L",
+     "STELLANTIS ESPAÑA, S.L.",
      56836808.49
     ],
     [
      "A04117297",
-     "COSENTINO INDUSTRIAL, S.A.",
+     "COSENTINO, SA",
      56707819.52
     ],
     [
@@ -15900,7 +15900,7 @@
     ],
     [
      "B84160423",
-     "NATURGY RENOVABLES S.L.U.",
+     "NATURGY RENOVABLES SL",
      54555510.32
     ],
     [
@@ -15930,12 +15930,12 @@
     ],
     [
      "G60667813",
-     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE",
+     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE CATALUNYA",
      50731756.89
     ],
     [
      "A35092683",
-     "GUAGUAS MUNICIPALES S.A.",
+     "GUAGUAS MUNICIPALES SA",
      50350918.66
     ],
     [
@@ -15965,27 +15965,27 @@
     ],
     [
      "Q0818003F",
-     "UNIVERSITAT POLITÈCNICA DE CATALUNYA",
+     "UNIVERSIDAD POLITECNICA DE CATALUÑA",
      47110855.81
     ],
     [
      "B46066361",
-     "FORD ESPAÑA SL",
+     "FORD ESPAÑA, S.L.",
      46602350.0
     ],
     [
      "P4800000D",
-     "DIPUTACION FORAL DE BIZKAIA",
+     "DIPUTACION FORAL BIZKAIA",
      46240072.74
     ],
     [
      "Q8650002B",
-     "UNIVERSIDAD DE VIGO",
+     "UNIVERSIDADE DE VIGO",
      46066797.79
     ],
     [
      "B93583615",
-     "CLEAN SUSTAINABLE ENERGY CLM S.L",
+     "CLEAN SUSTAINABLE ENERGY CASTILLA-LA MANCHA, S.L.",
      45343057.27
     ],
     [
@@ -16005,7 +16005,7 @@
     ],
     [
      "P5030300G",
-     "AYUNTAMIENTO DE ZARAGOZA",
+     "AYTO. ZARAGOZA (TESORERIA)",
      43466862.8
     ],
     [
@@ -16015,17 +16015,17 @@
     ],
     [
      "P1503000J",
-     "AYUNTAMIENTO DE A CORUÑA",
+     "CONCELLO DA CORUÑA",
      43339965.24
     ],
     [
      "Q2818029G",
-     "UNIVERSIDAD CARLOS III",
+     "UNIVERSIDAD CARLOS III DE MADRID",
      39867236.29
     ],
     [
      "B35137538",
-     "YUDAYA SL",
+     "YUDAYA, S.L.",
      39725813.29
     ],
     [
@@ -16050,7 +16050,7 @@
     ],
     [
      "B85324150",
-     "TERMOSOLAR PALMA SAETILLA, S.L.",
+     "TERMOSOLAR PALMA SAETILLA SL UNIPERSONAL",
      37825950.0
     ],
     [
@@ -16075,7 +16075,7 @@
     ],
     [
      "G81164105",
-     "FUNDACIÓN ACCION CONTRA EL HAMBRE",
+     "FUNDACION ACCION CONTRA EL HAMBRE",
      35537779.93
     ],
     [
@@ -16088,15 +16088,15 @@
     "fichero": "subvenciones-motivos-2023.json",
     "beneficiarios": 996,
     "puestos": 1000,
-    "importe": 19508761072.86,
+    "importe": 19508300686.49,
     "cobertura": 0.5234,
     "por_finalidad": {
      "Industria y Energía": 5863763534.05,
-     "Investigación, desarrollo e innovación": 2585928661.21,
+     "Investigación, desarrollo e innovación": 2585620571.85,
      "Infraestructuras": 2028489193.68,
      "Educación": 1749327709.5,
      "Otras actuaciones de carácter económico": 1479156007.98,
-     "Fomento del Empleo": 886017445.68,
+     "Fomento del Empleo": 885865148.67,
      "Servicios Sociales y Promoción Social": 854779394.17,
      "Comercio, Turismo y Pymes": 757784334.36,
      "Cooperación internacional para el desarrollo y cultural": 630574368.32,
@@ -16112,7 +16112,7 @@
      "Desempleo": 58920038.8
     },
     "por_instrumento": {
-     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 19023349900.91,
+     "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN": 19022889514.54,
      "VENTAJA FISCAL": 296145129.03,
      "PRÉSTAMO": 183475662.27,
      "OTROS INSTRUMENTOS DE AYUDA": 3505718.6,
@@ -16120,13 +16120,13 @@
     },
     "por_administracion": {
      "ESTADO": 11858961463.39,
-     "AUTONOMICA": 6887531430.48,
+     "AUTONOMICA": 6887071044.11,
      "LOCAL": 760033855.9,
      "OTROS": 2234323.09
     },
     "por_procedimiento": {
      "Concesión directa": 12866599349.73,
-     "Concurrencia competitiva": 6544060643.99,
+     "Concurrencia competitiva": 6543600257.62,
      "Sin clasificar (convocatorias pequeñas)": 98101079.14
     },
     "mrr": 6130920179.74,
@@ -16318,12 +16318,12 @@
    "total_fuente": 30839,
    "lista": "subvenciones-2022.json",
    "beneficiarios": 30839,
-   "total": 36620838580.79,
+   "total": 36620457387.28,
    "minimo": 100000.0,
    "por_tipo": {
     "P": [
      6260,
-     9171241613.69
+     9171191613.69
     ],
     "B": [
      11457,
@@ -16339,7 +16339,7 @@
     ],
     "G": [
      5707,
-     4737387937.28
+     4737056743.77
     ],
     "A": [
      2952,
@@ -16402,7 +16402,7 @@
     ],
     [
      "S3511001D",
-     "COMUNIDAD AUTÓNOMA DE CANARIAS",
+     "COMUNIDAD AUTONOMA DE CANARIAS",
      569047687.98
     ],
     [
@@ -16412,7 +16412,7 @@
     ],
     [
      "Q4618001D",
-     "UNIVERSIDAD DE VALENCIA",
+     "UNIVERSITAT DE VALENCIA - ESTUDI GENERAL",
      427770134.58
     ],
     [
@@ -16422,27 +16422,27 @@
     ],
     [
      "Q4618002B",
-     "UNIVERSIDAD POLITECNICA DE VALENCIA",
+     "UNIVERSITAT POLITECNICA DE VALENCIA",
      389311128.93
     ],
     [
      "S0811001G",
-     "NEUS CORTES VILA-SECA DIRECTORA DEL CA",
+     "GENERALITAT DE CATALUÑA",
      385416595.54
     ],
     [
      "Q2818002D",
-     "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVE",
+     "INVESTIGACIONES CIENTIFICAS CONSEJO SUPERIOR",
      358112538.74
     ],
     [
      "S0711001H",
-     "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+     "COMUNIDAD AUTONOMA DE LAS ISLAS BALEARES",
      351897862.06
     ],
     [
      "A08685471",
-     "CELSA OPCO, S.A.U",
+     "BARNA STEEL S.A.",
      346323069.95
     ],
     [
@@ -16462,7 +16462,7 @@
     ],
     [
      "A28092583",
-     "TECNICAS REUNIDAS S.A. TECNICAS REUNIDAS",
+     "TECNICAS REUNIDAS, S.A.",
      207511498.51
     ],
     [
@@ -16472,7 +16472,7 @@
     ],
     [
      "B64841927",
-     "VOLOTEA SL",
+     "VOLOTEA S.L",
      200013805.09
     ],
     [
@@ -16487,12 +16487,12 @@
     ],
     [
      "P0801900B",
-     "AJUNTAMENT DE BARCELONA",
+     "AYUNTAMIENTO DE BARCELONA",
      173411892.03
     ],
     [
      "S4833001C",
-     "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+     "COLEGIO PUBLICO LARREA",
      151436508.04
     ],
     [
@@ -16512,7 +16512,7 @@
     ],
     [
      "Q6250003H",
-     "UNIVERSIDAD JAUME I DE CASTELLON",
+     "UNIVERSIDAD JAUME I DE CASTELLÓ",
      113494990.09
     ],
     [
@@ -16527,7 +16527,7 @@
     ],
     [
      "G79963237",
-     "ASOC COMISION CATOLICA ESPAÑOLA DE MIGRACION",
+     "ACCEM",
      110826640.73
     ],
     [
@@ -16537,27 +16537,27 @@
     ],
     [
      "G28651529",
-     "COMISION ESPAÑOLA AYUDA AL REFUGIADO",
+     "COMISION ESPAÑOLA DE AYUDA AL REFUGIADO (CEAR)",
      102087534.16
     ],
     [
      "P4625200C",
-     "AYUNTAMIENTO DE VALENCIA",
+     "AYUNTAMIENTO DE VALÈNCIA",
      101257665.78
     ],
     [
      "Q5350015C",
-     "UNIVERSIDAD MIGUEL HERNANDEZ DE ELCHE",
+     "UNIVERSIDAD MIGUEL HERNÁNDEZ",
      99617337.39
     ],
     [
      "A65232357",
-     "ADAMO TELECOM IBERIA, S.A.",
+     "ADAMO TELECOM IBERIA SA",
      98141189.66
     ],
     [
      "P5030300G",
-     "AYUNTAMIENTO DE ZARAGOZA",
+     "AYTO. ZARAGOZA (TESORERIA)",
      96969452.63
     ],
     [
@@ -16577,12 +16577,12 @@
     ],
     [
      "S3333001J",
-     "PRINCIPADO DE ASTURIAS",
+     "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
      84907832.22
     ],
     [
      "A84818558",
-     "CORPORACION DE RADIO Y TELEVISION E",
+     "CORPORACION RADIO TV ESPAÑOLA SA",
      79777636.59
     ],
     [
@@ -16602,7 +16602,7 @@
     ],
     [
      "P0800258F",
-     "AREA METROPOLITANA DE BARCELONA",
+     "ÁREA METROPOLITANA DE BARCELONA",
      72094891.72
     ],
     [
@@ -16612,7 +16612,7 @@
     ],
     [
      "S4711001J",
-     "JUNTA DE CASTILLA Y LEON-SERVICIOS CENTRALES",
+     "JUNTA DE CASTILLA Y LEON - SERVICIOS CENTRALES",
      70446190.27
     ],
     [
@@ -16622,12 +16622,12 @@
     ],
     [
      "Q5856176B",
-     "CONSELL DE L'ADVOCACIA CATALANA",
+     "CONSELL DELS ILTRES COL.LEGIS D ADVOCATS DE CATALUNYA CCT",
      59480334.21
     ],
     [
      "S3011001I",
-     "COMUNIDAD AUTONOMA DE LA REGION DE MURCIA",
+     "COMUNIDAD AUTÓNOMA DE LA REGIÓN DE MURCIA",
      59082963.17
     ],
     [
@@ -16637,7 +16637,7 @@
     ],
     [
      "A83516641",
-     "WAMOS AIR, S.A.",
+     "WAMOS AIR SA",
      57846462.66
     ],
     [
@@ -16657,22 +16657,22 @@
     ],
     [
      "P3500001G",
-     "CABILDO INSULAR DE GRAN CANARIA",
+     "CABILDO INSULAR DE GRAN CANARIA CABILDO DE GRAN CANARIA",
      56733645.77
     ],
     [
      "A82018474",
-     "TELEFONICA DE ESPAÑA, S.A.U",
+     "TELEFONICA DE ESPAÑA, S.A.-SOC. UNIP.",
      56313406.7
     ],
     [
      "P5809509B",
-     "CONSORCI PER A LA GESTIÓ DE RESIDUS DEL VALLÈS ORIENTAL",
+     "CONS. GESTIO RESIDUS VALLES ORIENTA",
      55156362.96
     ],
     [
      "S0800099D",
-     "BARCELONA SUPERCOMPUTING CENTER CENTRO N",
+     "BARCELONA SUPERCOMPUTING CENTER-CENTRO NACIONAL DE SUPERCOMPUTACION (BSC-CNS)",
      54814737.07
     ],
     [
@@ -16687,7 +16687,7 @@
     ],
     [
      "Q9655132J",
-     "INSTITUT VALENCIÂ DE CULTURA",
+     "INSTITUT VALENCIÀ DE CULTURA",
      53255973.36
     ],
     [
@@ -16702,17 +16702,17 @@
     ],
     [
      "B82846817",
-     "EDISTRIBUCION REDES DIGITALES S.L",
+     "EDISTRIBUCION REDES DIGITALES SLU",
      48033027.55
     ],
     [
      "Q2818029G",
-     "UNIVERSIDAD CARLOS III",
+     "UNIVERSIDAD CARLOS III DE MADRID",
      48001336.38
     ],
     [
      "P2007400A",
-     "AYUNTAMIENTO DE DONOSTIA-SAN SEBASTIÁN",
+     "AYUNTAMIENTO DE DONOSTIA-SS. TESORERIA",
      47661344.57
     ],
     [
@@ -16722,7 +16722,7 @@
     ],
     [
      "Q0818003F",
-     "UNIVERSITAT POLITÈCNICA DE CATALUNYA",
+     "UNIVERSIDAD POLITECNICA DE CATALUÑA",
      46377943.81
     ],
     [
@@ -16752,7 +16752,7 @@
     ],
     [
      "G60667813",
-     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE",
+     "FUNDACIÓ PER A LA UNIVERSITAT OBERTA DE CATALUNYA",
      44129403.46
     ],
     [
@@ -16767,12 +16767,12 @@
     ],
     [
      "Q8650002B",
-     "UNIVERSIDAD DE VIGO",
+     "UNIVERSIDADE DE VIGO",
      43351620.66
     ],
     [
      "W0109762E",
-     "MEDWAY OPERADOR FERROVIARIO DE MERCADORI",
+     "MEDWAY, OPERADOR FERROVIARIO DE MERCADORIAS, S.A., SUC. ESPAÑA",
      43063056.85
     ],
     [
@@ -16792,12 +16792,12 @@
     ],
     [
      "A95075578",
-     "I-DE REDES ELECTRICAS INTELIGENTES SAU",
+     "I-DE REDES ELÉCTRICAS INTELIGENTES, S.A.U.",
      41408274.26
     ],
     [
      "P0810000J",
-     "AJUNTAMENT L'HOSPITALET LLOBREGAT",
+     "AJUNTAMENT DE L HOSPITALET DE LLOBREGAT",
      41400284.76
     ],
     [
@@ -16812,12 +16812,12 @@
     ],
     [
      "Q2818016D",
-     "UNIVERSIDAD NACIONAL EDUCACION DISTANCIA",
+     "UNIVERSIDAD NAC. DE EDUCACION A DISTANCI",
      37838934.18
     ],
     [
      "A86868114",
-     "RENFE MERCANCÍAS SME S.A.",
+     "RENFE MERCANCIAS SOCIEDAD MERCANTIL ESTATAL SA",
      37819160.0
     ],
     [
@@ -16832,17 +16832,17 @@
     ],
     [
      "A28047223",
-     "REPSOL PETROLEO S.A.",
+     "REPSOL PETROLEO SA",
      35588032.82
     ],
     [
      "G73600553",
-     "FUNDACION CEPAIM ACC.SOC.INT.MIGR.",
+     "FUNDACIÓN CEPAIM ACCIÓN INTEGRAL CON MIGRANTES",
      35090147.04
     ],
     [
      "B85324150",
-     "TERMOSOLAR PALMA SAETILLA, S.L.",
+     "TERMOSOLAR PALMA SAETILLA SL UNIPERSONAL",
      34804188.45
     ],
     [
@@ -16872,17 +16872,17 @@
     ],
     [
      "Q0801209H",
-     "CONSORCI DEL LABORATORI DE LLUM DEL",
+     "CONSORCIO PARA LA CONSTRUCCION, EQUIPAMIENTO Y EXPLOTACION DE LA FUENTE DE LUZ DE SINCROTRON",
      34239607.31
     ],
     [
      "A61351540",
-     "GRUPO INVERSOR HESPERIA SA",
+     "GRUPO INVERSOR HESPERIA S.A",
      34099521.95
     ],
     [
      "Q4818001B",
-     "EUSKAL HERRIKO UNIBERTSITATEA",
+     "UNIVERSIDAD PAIS VASCO",
      33879805.36
     ],
     [
@@ -16892,7 +16892,7 @@
     ],
     [
      "B35236355",
-     "AQUANARIA S.L.",
+     "AQUANARIA SL",
      33355012.81
     ]
    ],
