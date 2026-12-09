@@ -13,9 +13,7 @@
   "entregas": {
    "descargado": "2026-11-16T21:26:15+00:00",
    "hash": "2e03bfb7081ce3d8",
-   "fichero": "entregas.json",
-   "error_fecha": "2026-12-08T19:39:42+00:00",
-   "error": "SourceError: No se pudo conectar con https://www.hacienda.gob.es/es-es/cdi/paginas/sistemasfinanciaciondeuda/informacionccaas/informes%20financiacion%20comunidades%20autonomas1.aspx: HTTPSConnectionPool(host='www.hacienda.gob.es', port=443): Max retries exceeded with url: /es-es/cdi/paginas/sistemasfinanciaciondeuda/informacionccaas/informes%20financiacion%20comunidades%20autonomas1.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hacienda.gob.es', port=443) at 0x7f5fa3fb5970>, 'Connection to www.hacienda.gob.es timed out. (connect timeout=60)'))"
+   "fichero": "entregas.json"
   },
   "ccaa": {
    "descargado": "2026-11-17T13:17:57+00:00",
@@ -30,11 +28,13 @@
   "poblacion": {
    "descargado": "2026-11-24T19:06:04+00:00",
    "hash": "baabc4aea9633696",
-   "fichero": "poblacion.json"
+   "fichero": "poblacion.json",
+   "error": "SourceError: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/56940?nult=1 respondió 503",
+   "error_fecha": "2026-12-09T22:36:07+00:00"
   },
   "subvenciones": {
-   "descargado": "2026-12-08T19:52:06+00:00",
-   "hash": "2ad6a78ecdc1bc38",
+   "descargado": "2026-12-09T22:39:06+00:00",
+   "hash": "eae0233c1623afab",
    "fichero": "subvenciones.json"
   },
   "contratos": {
